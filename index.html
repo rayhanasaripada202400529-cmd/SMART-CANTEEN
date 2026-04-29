@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Canteen</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <header>
+    <h1>Smart Canteen</h1>
+  </header>
+
+  <main>
+    <section id="menu-section">
+      <h2>Menu</h2>
+      <ul id="menu-list"></ul>
+      <h3>Add Menu Item</h3>
+      <form id="menu-form">
+        <input type="text" id="menu-name" placeholder="Name" required>
+        <input type="number" id="menu-price" placeholder="Price" required>
+        <button type="submit">Add Item</button>
+      </form>
+    </section>
+
+    <section id="orders-section">
+      <h2>Orders</h2>
+      <ul id="orders-list"></ul>
+      <h3>Place Order</h3>
+      
+      <form id="order-form">
+        <input type="text" id="user-id" placeholder="User ID" required>
+        <input type="text" id="food-name" placeholder="Food Name" required>
+        <input type="number" id="quantity" placeholder="Quantity" required>
+        <button type="submit">Place Order</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
